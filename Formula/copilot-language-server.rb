@@ -3,14 +3,14 @@ require "language/node"
 class CopilotLanguageServer < Formula
   desc "GitHub Copilot Language Server"
   homepage "https://github.com/github/copilot-language-server"
-  url "https://registry.npmjs.org/@github/copilot-language-server/-/copilot-language-server-1.579.0.tgz"
-  sha256 "dd87896daab54074369314aa4c932bc8b357fc1b4e25ee0bfd0eea9de473a82a"
+  url "https://registry.npmjs.org/@github/copilot-language-server/-/copilot-language-server-1.580.1.tgz"
+  sha256 "4b56fba9a689e9b20aaef2fa67564c1ca9fd213329c3ab64d1e837c895e72f42"
   license "MIT"
 
   depends_on "node"
 
   def install
-    system "npm", "install", *Language::Node.std_npm_install_args(libexec), "@github/copilot-language-server@1.579.0"
+    system "npm", "install", *Language::Node.std_npm_install_args(libexec), "@github/copilot-language-server@1.580.1"
     bin.install_symlink Dir["#{libexec}/bin/*"]
   end
 
