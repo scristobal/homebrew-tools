@@ -1,8 +1,8 @@
 class ShaderLanguageServer < Formula
   desc "Language server for HLSL, GLSL and WGSL shaders"
   homepage "https://github.com/antaalt/shader-sense"
-  url "https://static.crates.io/crates/shader_language_server/shader_language_server-2.1.0.crate"
-  sha256 "91b89a956fcc6fd428d36d65ff135342dccec8d21cd08290cbeb2bbe990bac8d"
+  url "https://static.crates.io/crates/shader_language_server/shader_language_server-2.1.1.crate"
+  sha256 "b952c7dcac7437ad6ad88255571a1a9c5f8814adca10a4d8a36c89316c4b6be3"
   license "MIT"
 
   depends_on "rust" => :build
